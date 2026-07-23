@@ -46,5 +46,7 @@ string smallestSubsequence(string s) {
 
 int main()
 {
-    string s = 
+    string s = cbacdcbc;
+    cout<<smallestSubsequence(s);
+    return 0;
 }
